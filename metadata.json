@@ -1,0 +1,6 @@
+{
+  "name": "HM – Buy. Sell. Discover.",
+  "description": "HM is a multi-vendor e-commerce marketplace featuring 19+ product categories, smart visual and voice search, secure Indian payments, order tracking, seller hub, and admin operations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
